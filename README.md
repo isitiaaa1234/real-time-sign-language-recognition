@@ -41,3 +41,13 @@ data/
 Rename the downloaded folder(if from kaggle) to asl_alphabet and then place it correctly.
 Each folder contains images of the corresponding gesture
 Folder names represent class labels
+
+How to Run
+1. Install dependencies
+pip install -r requirements.txt
+2. Preprocess dataset
+python src/preprocess.py
+3. Train model
+python src/train.py
+4. Run real-time system
+python src/realtime.py
